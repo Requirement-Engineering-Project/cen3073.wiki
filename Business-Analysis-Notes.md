@@ -2,7 +2,7 @@
 
 A business requirement specification describes the why a business is either changing or developing a system, what standards the system is subject to, and defines system requirements (which specific users interact with the system and for which specific purpose).
 
-## [Software Engineering Body of Knowledge Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+## [Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 
 Understanding the context of the field in which the system will be deployed is important. From there, business goals and stakeholder needs should be the focus of analysis.
 
