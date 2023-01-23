@@ -12,11 +12,11 @@ At its core, MA is about functionality, not implementation. By figuring out what
 
 A few techniques used in Mission Analysis are use case analysis, modeling, simulation, and prototyping.
 
-## IEEE 29148-2018 - 6.2 Business or mission analysis process
+## [IEEE 29148-2018](https://standards.ieee.org/ieee/29148/6937/) - 6.2 Business or mission analysis process
 
 The purpose of the Business or Mission Analysis process is to define the business or mission problem or opportunity, characterize the solution space, and determine potential solution class(es) that could address a problem or take advantage of an opportunity.
 
-## IEEE 29148-2018 - 9.3 Business requirements specification (BRS) content
+## [IEEE 29148-2018](https://standards.ieee.org/ieee/29148/6937/) - 9.3 Business requirements specification (BRS) content
 
 Identifying business scope (or business domain) means identifying the business domain, major stakeholders, missions, goals, and objectives. Business scope also encompasses business environment, business model, information environment, business processes, operational policies and rules, constraints, modes, quality and structure.
 
