@@ -15,7 +15,7 @@ Nonfunctional requirements constrain of the functionality of the system.
 Requirements express system needs along with their constraints and conditions. Requirements of the same category are usually worded similarly, and there are conventions and standards in place to assist in writing them.
 Taken from [29148-2018 5.2.4](https://www.iso.org/standard/72089.html)
 
-##  Characteristics of Individual Requirements(https://www.iso.org/standard/72089.html)
+##  Characteristics of Individual Requirements
 
 Stakeholder, system and system element requirements each consist of important characteristics that describe the requirement.
 For example, a few are: necessary, appropriate, complete, and singular.
