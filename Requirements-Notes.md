@@ -13,12 +13,14 @@ Nonfunctional requirements constrain of the functionality of the system.
 ## Requirements Construct
 
 Requirements express system needs along with their constraints and conditions. Requirements of the same category are usually worded similarly, and there are conventions and standards in place to assist in writing them.
+
 Taken from [29148-2018 5.2.4](https://www.iso.org/standard/72089.html)
 
 ##  Characteristics of Individual Requirements
 
 Stakeholder, system and system element requirements each consist of important characteristics that describe the requirement.
 For example, a few are: necessary, appropriate, complete, and singular.
+
 Taken from [29148-2018 5.2.5](https://www.iso.org/standard/72089.html)
 
 ## Requirements Language Criteria 
@@ -31,6 +33,7 @@ Taken from [29148-2018 5.2.7](https://www.iso.org/standard/72089.html)
 
 Requirements can have different attributes associated with them in order to help with estimation and planning.
 For example, identification, difficulty, and rationale are a few. These are all important because they provide context for the requirements in terms of the project.
+
 Taken from [29148-2018 5.2.8](https://www.iso.org/standard/72089.html)
 
 # Sample Requirement Statement
