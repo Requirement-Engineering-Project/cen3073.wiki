@@ -23,6 +23,7 @@ Identifying business scope (or business domain) means identifying the business d
 ## [The Business Analysis Process](https://www.bridging-the-gap.com/business-analysis-process/)
 
 This Business Analysis Framework consists of 8 steps:
+
 	1. Get Oriented - Understand project history and existing systems, identify primary stakeholders.
 	2. Discover the Primary Business Objectives - *Why* the project.
 	3. Define Scope - Determine how different team members can contribute to the project and how the solution fits within the context of the business objectives.
