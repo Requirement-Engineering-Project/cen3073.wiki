@@ -64,6 +64,10 @@ The video game development team interacts with the business by providing value.
 
 The game publisher influences the business by helping to guide the development team. 
 
+## References
+[IEEE 29148-2018](https://standards.ieee.org/ieee/29148/6937/) Sections 8.2, 9.2, 9.3
+
+
 # Business management requirements
 ## Business environment
 
