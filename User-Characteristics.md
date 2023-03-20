@@ -1,7 +1,7 @@
 ## Stakeholders
 
 * Customers
-    * Influences the business by both providing feedback and providing a viable market for the product. Customers are the primary operators for the website.
+    * Influences the business by both providing feedback and providing a viable market for the product. Customers are the primary operators of the website.
 
 * Development Team
     * Works to develop a website for the business. The development team is integral to the project as there can be no product without a development team.
