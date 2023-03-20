@@ -33,7 +33,7 @@ Product Owner
 * What information would you like to display about the business?
 * What information would you like to display about the games?
 
-### Prototypes.
+### Prototypes
 For developing our prototype, we will use Figma. It allows easy collaboration tools, is easily exportable to different formats, and is able to display interactivity within the project.
 The first step in our prototyping process is to develop a wireframe. After receiving feedback from the product owner and adjusting the design, the next step of mockup development can start. This involves refining the wireframe to be more detailed, accurate, and specific in terms of design and implementation details. After a similar feedback process for the wireframe, a prototype can be made to accurately model how the website will function as a final product.
 
