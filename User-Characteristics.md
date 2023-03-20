@@ -11,7 +11,7 @@
 
 ## User Characteristics
 
-Disabled users who visit the website will be accommodated through standards that meet ADA requirements. Most of the website shall not include jargon, so users that do not have technical expertise will feel more comfortable interacting with the system. However, certain aspects of the website related to the technical side of game development will make sure of jargon to allow those with technical expertise to get more information. New or inexperienced users should not find the website hard to use because of its simplicity. With clear labels and proper sections, all users will be able to find the website easier to use than the average website.
+Disabled users who visit the website will be accommodated through standards that meet ADA requirements. Most of the website shall not include jargon, so users that do not have technical expertise will feel more comfortable interacting with the system. However, certain aspects of the website related to the technical side of game development will use jargon to allow those with technical expertise to get more information. New or inexperienced users should not find the website hard to use because of its simplicity. With clear labels and proper sections, all users will be able to find the website easier to use than the average website.
 
 ## Elicitation Plan
 
